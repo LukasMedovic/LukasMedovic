@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.35">
-      <stop offset="0%" stop-color="#16080a"/>
-      <stop offset="45%" stop-color="#4a0d12"/>
-      <stop offset="100%" stop-color="#b3121b"/>
+      <stop offset="0%" stop-color="#050608"/>
+      <stop offset="45%" stop-color="#0F2740"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
     </linearGradient>
     <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6">
-      <stop offset="0%" stop-color="#ff4d5a" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#ff4d5a" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
@@ -24,12 +24,12 @@
       <animate attributeName="x" from="-300" to="1300" dur="6s" repeatCount="indefinite"/>
     </rect>
   </g>
-  <rect x="10.5" y="10.5" width="979" height="209" rx="28" fill="none" stroke="#ff6b78" stroke-opacity="0.35"/>
+  <rect x="10.5" y="10.5" width="979" height="209" rx="28" fill="none" stroke="#60A5FA" stroke-opacity="0.35"/>
 
   <text x="500" y="122" text-anchor="middle" fill="#ffffff"
         font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif"
         font-size="60" font-weight="700" letter-spacing="0.5">Lukáš Medovič</text>
-  <text x="500" y="164" text-anchor="middle" fill="#ffd6dc"
+  <text x="500" y="164" text-anchor="middle" fill="#C7DBFF"
         font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif"
         font-size="19" font-weight="500" letter-spacing="1.5">Software Engineer · AI Security · Founder @ RAGUARD</text>
 </svg>
