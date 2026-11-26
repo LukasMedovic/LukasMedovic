@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Lukáš Medovič · Software Engineer · Security &amp; GRC · Founder @ RAGUARD"/>
+<img src="assets/banner.svg" width="100%" alt="Lukáš Medovič · AI &amp; Security Engineer · Founder · AI Lecturer &amp; Speaker"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=900&color=60A5FA&center=true&vCenter=true&width=560&height=32&lines=%3E+GRC+%C3%97+AI+automation;%3E+building+NIS2+compliance+%40+RAGUARD;%3E+LLM+agents+for+pentesting;%3E+shipping+from+Brno%2C+CZ" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=900&color=60A5FA&center=true&vCenter=true&width=560&height=32&lines=%3E+AI+%26+security+engineer;%3E+building+NIS2+compliance+%40+RAGUARD;%3E+LLM+agents+for+pentesting;%3E+AI+lecturer+%26+speaker" alt="typing"/>
 
 <br/><br/>
 
@@ -19,7 +19,7 @@
 
 <img src="assets/h-about.svg" width="100%" alt="01 about"/>
 
-<img src="assets/about.svg" width="100%" alt="Software Engineer, Security and GRC, building RAGUARD, Zebra Technologies, Redamp.io, MBA in Cybersecurity, VUT Brno"/>
+<img src="assets/about.svg" width="100%" alt="AI and Security Engineer, building RAGUARD, Zebra Technologies, Redamp.io, MBA in Cybersecurity, VUT Brno"/>
 
 <img src="assets/impact.svg" width="100%" alt="endpoint audit score 65 to 92, top 5 of 36 BoosterChallenge, 2 pilot clients, 20+ AI workshops"/>
 
@@ -33,12 +33,7 @@
 
 <img src="assets/h-projects.svg" width="100%" alt="03 projects"/>
 
-<p align="center">
-<a href="https://raguard.cz"><img src="assets/p-raguard.svg" width="49%" alt="RAGUARD"/></a>
-<img src="assets/p-pentest.svg" width="49%" alt="LLM Pentest Agents"/>
-<img src="assets/p-zebra.svg" width="49%" alt="Commissioning Platform"/>
-<img src="assets/p-nis2.svg" width="49%" alt="NIS2 Azure Architecture"/>
-</p>
+<img src="assets/projects.svg" width="100%" alt="RAGUARD, LLM Pentest Agents, Blog to Voice Pipeline, Commissioning Platform"/>
 
 <br/>
 
